@@ -1,3 +1,6 @@
+[[https://github.com/HelmchenLabSoftware/contrast-marker-video-tracker/blob/master/docs/img/gui-main.png|alt=gui-main]]
+
+
 Currently used approach is a combination of automatic and manual processing, where the user does not have to explicitly specify regions of interest, but has to manually tweak the algorithm parameters to eliminate spurious regions and help algorithm navigate during the situations where the correct regions are not visible. The approach can be subdivided into the following stages
 
 1. [Preprocessing](Currently-used-solutions#1-preprocessing)
