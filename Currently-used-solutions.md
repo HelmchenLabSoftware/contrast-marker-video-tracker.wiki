@@ -7,6 +7,9 @@ Currently used approach is a combination of automatic and manual processing, whe
 5. [Filtering](Currently-used-solutions#5-filtering)
 
 ### 1. Preprocessing
+
+[[https://github.com/HelmchenLabSoftware/contrast-marker-video-tracker/blob/master/docs/img/mouse-run-overlay.png]]
+
 Thanks to the enhanced visibility of retro-reflective beads, the ROI mostly stand out in terms of contrast. Good results are achieved by
 1. Applying a background subtraction routine
 2. Select a narrow contrast range, which is specific to ROI.
