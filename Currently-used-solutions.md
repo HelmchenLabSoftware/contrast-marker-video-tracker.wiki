@@ -8,7 +8,7 @@ Currently used approach is a combination of automatic and manual processing, whe
 
 ### 1. Preprocessing
 
-[[https://github.com/HelmchenLabSoftware/contrast-marker-video-tracker/blob/master/docs/img/mouse-run-overlay.png]]
+[[https://github.com/HelmchenLabSoftware/contrast-marker-video-tracker/blob/master/docs/img/mouse-run-threshold.png|alt=mouse-run-threshold]]
 
 Thanks to the enhanced visibility of retro-reflective beads, the ROI mostly stand out in terms of contrast. Good results are achieved by
 1. Applying a background subtraction routine
@@ -17,6 +17,9 @@ Thanks to the enhanced visibility of retro-reflective beads, the ROI mostly stan
 Note that this operation needs to be performed only once. This is a very fast procedure, but it relies on the assumption that the background contrast does not change during the trial.
 
 ### 2. ROI automatic identification
+
+[[https://github.com/HelmchenLabSoftware/contrast-marker-video-tracker/blob/master/docs/img/mouse-run-overlay.png|alt=mouse-run-overlay]]
+
 A simple Breath-First-Search algorithm, (BFS, known as as bwconncomp in Matlab) can be used to partition a frame into nonzero connected components – the ROI. Clearly, the naive algorithm generates too many regions. Some fake ROI appear due to noise. Some real regions can split because of temporary loss of reflection in the middle of the region under certain angles, or because of another object getting in the way. The most straightforward approach to address this problem is to
 
 1. Merge regions within certain grace radius, thus considering loosely separated regions as one.
