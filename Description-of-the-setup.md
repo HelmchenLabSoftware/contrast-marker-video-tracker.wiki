@@ -1,4 +1,4 @@
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/HelmchenLabSoftware/contrast-marker-video-tracker/blob/master/docs/img/mouse-run-1.png|alt=mouse-run-img]]
 
 The behaving animal (mouse) is running on a wheel. It is illuminated using an infrared light source and imaged using an infrared camera. The animal is unable to see infrared light, which is essential, because visual stimulus may interfere with the experiment. The task of the limb detection algorithm is to identify the positions of the 5 marked spots on the joints of the right front limb of the animal as a function of time. The detection is challenging because of the following reasons
 
