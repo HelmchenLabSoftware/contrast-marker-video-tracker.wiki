@@ -1,4 +1,3 @@
-## Future approaches
 Clearly, there are exceptions for any simple rule we can devise to identify the spots. Therefore, it is necessary to do a composite criterion, which would include a compromise between several different approaches.
 
 ### 1. Correlation analysis
