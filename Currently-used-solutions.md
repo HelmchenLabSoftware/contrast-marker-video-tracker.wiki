@@ -33,12 +33,17 @@ This approach is good, but imperfect. Currently, the main problem is fingers: in
 The major advantage of this approach is that it only depends on the current frame, and is therefore fault tolerant to loss of pixels. But this by itself does not really solve the problem, as the individual regions found in each frame still will have to be time-connected
 
 ### 3. Time-connecting ROI into traces
+
+[[https://github.com/HelmchenLabSoftware/contrast-marker-video-tracker/blob/master/docs/img/l2norm.png|alt=l2norm]]
+
 A recombination algorithm is necessary to combine separated regions together based on the shortest distance. A further algorithm must connect regions disjoint in time according to overlap in their trajectories.
 
 Initially, it is not obvious how are regions connected from frame to frame. At first, connecting regions according to shortest distance makes sense. If there are extra regions unrelated to markings, they will appear and disappear, and may interfere with the above procedure
 The extra regions will need to be deleted afterwards. Firstly, delete all regions that are too big or too small to be relevant. Then automatically deleting all regions that only persist in small part of the movie, and then manually deleting entire sequences of persistent regions that are not related to markings.
 
 ### 4. Time-connecting traces
+
+[[https://github.com/HelmchenLabSoftware/contrast-marker-video-tracker/blob/master/docs/img/manual-trace-merger.png|alt=manual-trace-merger]]
 
 ### 5. Filtering
 Finally, all remaining traces that connect to nothing or are persistent noise can be filtered by
