@@ -4,3 +4,4 @@ The Contrast Marker Video Tracker (CMVT) is a tool designed to track joints of a
 [Description of the setup](Description-of-the-setup)  
 [Previously used solutions](Previously-used-solutions)  
 [Currently used solutions](Currently-used-solutions)  
+[Future approaches](Future-approaches)  
