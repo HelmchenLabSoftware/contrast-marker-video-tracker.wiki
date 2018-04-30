@@ -28,9 +28,10 @@ A simple Breath-First-Search algorithm, (BFS, known as as bwconncomp in Matlab) 
 1. Merge regions within certain grace radius, thus considering loosely separated regions as one.
 2. Deleting all regions that are too small, thus reducing noise.
 
-This approach is good, but imperfect. Currently, the main problem is fingers: in addition to appearing and disappearing ROI, the ROI can also be so close together they merge in the contrast view. This problem is significant for later trace assembly. It will not be possible to separate the 3 finger ROI’s into distinct trajectories with gaps, because the merged ROI will be randomly connected to one of its predecessors, resulting in intersecting trajectories.
+The major **advantage** of this approach is that it only depends on the current frame, and is therefore fault tolerant to temporary disappearance of regions.
 
-The major advantage of this approach is that it only depends on the current frame, and is therefore fault tolerant to loss of pixels. But this by itself does not really solve the problem, as the individual regions found in each frame still will have to be time-connected
+The major **disadvantage** is that the experiment is not consistent with the assumptions behind this strategy. 
+For example, marks on the animal fingers may appear and disappear, cross, and get close enough to effectively merge. About half of the time, less than 3 ROI are visible. Due to this, precise identification of traces of all 3 ROI on the fingers seems infeasible. Instead, one can compute the **average** trace of all 3, as well as estimate "**collectedness**" of the paw by counting the number of visible regions within the area.
 
 ### 3. Time-connecting ROI into traces
 
