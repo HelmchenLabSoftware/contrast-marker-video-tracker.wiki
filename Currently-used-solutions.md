@@ -1,7 +1,7 @@
 ### 1. Overview
 Currently used approach is a combination of automatic and manual processing, where the user does not have to explicitly specify regions of interest, but has to manually tweak the algorithm parameters to eliminate spurious regions and help algorithm navigate during the situations where the correct regions are not visible. The approach can be subdivided into the following stages
 
-1. [Preprocessing](#Preprocessing)
+1. [Preprocessing](#2.-Preprocessing)
 2. ROI automatic identification
 3. Time-connecting ROI into traces
 4. Time-connecting traces
