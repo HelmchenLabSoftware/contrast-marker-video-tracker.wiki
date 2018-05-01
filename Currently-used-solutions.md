@@ -25,7 +25,7 @@ Note that this operation needs to be performed only once. This is a very fast pr
 
 A simple Breath-First-Search algorithm, (BFS, known as as bwconncomp in Matlab) can be used to partition a frame into nonzero connected components – the ROI. Clearly, the naive algorithm generates too many regions. Some fake ROI appear due to noise. Some real regions can split because of temporary loss of reflection in the middle of the region under certain angles, or because of another object getting in the way. The most straightforward approach to address this problem is to
 
-1. Merge regions within certain grace radius, thus considering loosely separated regions as one.
+1. *Clustering*: Merging all 
 2. Deleting all regions that are too small, thus reducing noise.
 
 The major **advantage** of this approach is that it only depends on the current frame, and is therefore fault tolerant to temporary disappearance of regions.
