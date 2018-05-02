@@ -1,5 +1,5 @@
 * [TODO] Video storage space optimization
-  * [DONE] Increase frame rate to 200 fps.
+  * %[DONE]% Increase frame rate to 200 fps.
   * [TODO] Videos with JPEG compression are significantly smaller. Investigate if it is acceptable
   * [TODO] Strategy to auto-crop video
   * [TODO] Strategy to downsample framerate after processing
